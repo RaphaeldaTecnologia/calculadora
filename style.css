@@ -1,0 +1,97 @@
+/* Estilos gerais da página */
+body {
+  background-color: #1e1e1e;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Container que agrupa título e calculadora */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px; /* Espaçamento entre título e calculadora */
+}
+
+/* Estilo do título */
+.titulo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #f0f0f0;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* --- Aqui vão os estilos da calculadora (se quiser me passar seu style.css posso adaptar) --- */
+
+body {
+  background: #1e1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.calculator {
+  background: #333;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #000;
+  padding: 20px;
+  width: 300px;
+}
+
+.display {
+  width: 100%;
+  height: 60px;
+  font-size: 2em;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  background-color: #000;
+  color: #0f0;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 60px;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 5px;
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #777;
+}
+
+button.zero {
+  grid-column: span 2;
+}
+.titulo {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 2.5rem;      /* tamanho grande, tipo 40px */
+  font-weight: 700;       /* negrito */
+  color: #f0f0f0;         /* branco claro para fundo escuro */
+  text-align: center;     /* centralizado horizontalmente */
+  margin-top: 40px;       /* espaço em cima */
+  margin-bottom: 30px;    /* espaço embaixo */
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7); /* sombra suave para destaque */
+}
